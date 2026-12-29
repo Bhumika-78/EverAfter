@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom';
 import { Copy, Trash2, Pencil, Eye } from 'lucide-react';
 
 export default function SharePanel({ id, onEdit, onDelete }) {
-  const url = `${location.origin}/l/${id}`;
+  const productionOrigin = 'https://everafter-delta-nine.vercel.app';
+  const url = `${productionOrigin}/l/${id}`;
   const [note, setNote] = useState('');
   const copy = async () => {
     try {
