@@ -9,6 +9,18 @@ export default defineConfig(() => {
     plugins: [
       react(),
       tailwindcss(),
+      {
+        name: 'inject-absolute-og-url',
+        transformIndexHtml(html: string): string {
+          const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL || '';
+          const appUrl = process.env.APP_URL && /^https?:\/\//i.test(process.env.APP_URL) ? process.env.APP_URL.replace(/\/$/, '') : '';
+          const siteOrigin = (vercelHost ? `https://${vercelHost.replace(/^https?:\/\//i, '').replace(/\/$/, '')}` : '') || appUrl;
+          if (!siteOrigin) return html;
+          return html
+            .replaceAll('content="/og-preview.jpg"', `content="${siteOrigin}/og-preview.jpg"`)
+            .replace('</head>', `    <meta property="og:url" content="${siteOrigin}/" />\n  </head>`);
+        },
+      },
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
