@@ -341,6 +341,13 @@ details summary { cursor: pointer; font-weight: 700; min-height: 40px; display: 
   .nav nav a { padding: 6px 8px; font-size: .84rem; }
   .nav-right, .controls { gap: 4px; }
   .nav .icon-btn { min-width: 34px; height: 34px; }
+  .nav .icon-btn.github {
+    background: #f4b942;
+    border: 2px solid #fff0c2;
+    color: #30220d;
+    box-shadow: 0 0 0 3px rgb(244 185 66 / .22);
+    transform: scale(1.08);
+  }
   /* Characters take reserved space below the content instead of floating over it. */
   .cast, .cast.compact { position: relative; height: auto; display: flex; flex-direction: row-reverse; justify-content: space-between; padding: 0 10px 10px; margin-top: -110px; }
   .studio-world .cast { margin-top: -115px; }
