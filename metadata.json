@@ -1,0 +1,6 @@
+{
+  "name": "Everafter",
+  "description": "Letters that open into little worlds — write, seal, decorate, and share interactive illustrated letters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
