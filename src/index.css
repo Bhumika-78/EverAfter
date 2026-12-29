@@ -335,12 +335,12 @@ details summary { cursor: pointer; font-weight: 700; min-height: 40px; display: 
   .hero-stage { max-width: 360px; }
   .hero-relay { height: 100px; }
   .hide-xs { display: none !important; }
-  .nav { padding: 12px 12px; gap: 8px; }
-  .brand { font-size: 1.48rem; }
+  .nav { padding: 11px 10px; gap: 6px; }
+  .brand { font-size: 1.38rem; }
   .nav nav { gap: 2px; }
-  .nav nav a { padding: 7px 10px; font-size: .86rem; }
+  .nav nav a { padding: 6px 8px; font-size: .84rem; }
   .nav-right, .controls { gap: 4px; }
-  .nav .icon-btn { min-width: 36px; height: 36px; }
+  .nav .icon-btn { min-width: 34px; height: 34px; }
   /* Characters take reserved space below the content instead of floating over it. */
   .cast, .cast.compact { position: relative; height: auto; display: flex; flex-direction: row-reverse; justify-content: space-between; padding: 0 10px 10px; margin-top: -110px; }
   .studio-world .cast { margin-top: -115px; }
