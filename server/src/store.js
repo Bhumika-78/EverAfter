@@ -1,5 +1,6 @@
-// In-memory letter store (mocked for AI Studio container runtime — letters reset on server restart).
-// For persistent storage in production, swap in MongoDB or Firestore.
+import { MongoClient } from 'mongodb';
+
+// In-memory letter store for local development and environments without MongoDB.
 export function memoryStore() {
   const map = new Map();
   return {
@@ -11,5 +12,45 @@ export function memoryStore() {
     },
     remove: async (id) => { map.delete(id); },
     close: async () => {},
+  };
+}
+
+export function mongoStore(uri) {
+  let client;
+  let collection;
+  let connecting;
+
+  const connect = async () => {
+    if (!collection) {
+      connecting ||= (async () => {
+        const mongo = new MongoClient(uri);
+        await mongo.connect();
+        client = mongo;
+        collection = mongo.db().collection('letters');
+      })();
+      await connecting;
+    }
+    return collection;
+  };
+
+  return {
+    create: async (doc) => {
+      await (await connect()).insertOne(doc);
+    },
+    get: async (id) => {
+      return await (await connect()).findOne({ _id: id });
+    },
+    update: async (id, patch) => {
+      await (await connect()).updateOne({ _id: id }, { $set: patch });
+    },
+    remove: async (id) => {
+      await (await connect()).deleteOne({ _id: id });
+    },
+    close: async () => {
+      if (client) await client.close();
+      client = undefined;
+      collection = undefined;
+      connecting = undefined;
+    },
   };
 }

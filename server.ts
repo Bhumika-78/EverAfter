@@ -4,17 +4,16 @@ import path from 'node:path';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { createApiApp, attachErrorHandler } from './server/src/app.js';
-import { memoryStore } from './server/src/store.js';
+import { memoryStore, mongoStore } from './server/src/store.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT || 3000);
 const isProd = process.env.NODE_ENV === 'production';
 
 async function start() {
-  const store = memoryStore();
-  if (!process.env.MONGODB_URI) {
-    console.warn('No MONGODB_URI: letters are kept in memory and lost on restart.');
-  }
+  const hasMongo = Boolean(process.env.MONGODB_URI);
+  const store = hasMongo ? mongoStore(process.env.MONGODB_URI) : memoryStore();
+  if (!hasMongo) console.warn('No MONGODB_URI: letters are kept in memory and lost on restart.');
 
   const app = createApiApp(store, {
     aiKey: process.env.ANTHROPIC_API_KEY,
