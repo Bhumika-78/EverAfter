@@ -1,0 +1,198 @@
+<svg viewBox="0 0 980 320" width="980" height="320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Special Delivery — Everafter: a little something for you.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140d33"/>
+      <stop offset="48%" stop-color="#301a59"/>
+      <stop offset="100%" stop-color="#6b2b68"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="82%" cy="28%" r="44%">
+      <stop offset="0%" stop-color="#ffe8a3" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#ff8ec6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ff8ec6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftGlow" cx="18%" cy="76%" r="40%">
+      <stop offset="0%" stop-color="#7cdfff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7cdfff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="creamCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="100%" stop-color="#f4e2c2"/>
+    </linearGradient>
+    <linearGradient id="envBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3d9b4"/>
+      <stop offset="100%" stop-color="#e3bd8f"/>
+    </linearGradient>
+    <linearGradient id="envFlap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe9c2"/>
+      <stop offset="100%" stop-color="#dfb984"/>
+    </linearGradient>
+    <radialGradient id="sealGrad" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ff6b8a"/>
+      <stop offset="58%" stop-color="#c42246"/>
+      <stop offset="100%" stop-color="#7d122b"/>
+    </radialGradient>
+    <linearGradient id="goldText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff7dd"/>
+      <stop offset="100%" stop-color="#ffd17b"/>
+    </linearGradient>
+    <pattern id="airmail" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="10" height="28" fill="#d94e67" fill-opacity="0.52"/>
+      <rect x="10" width="4" height="28" fill="none"/>
+      <rect x="14" width="10" height="28" fill="#5b88c9" fill-opacity="0.46"/>
+    </pattern>
+    <filter id="drop" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#09041d" flood-opacity="0.58"/>
+    </filter>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .float-env { animation: floatEnv 4.8s ease-in-out infinite; transform-origin: 725px 175px; }
+      @keyframes floatEnv {
+        0%, 100% { transform: translateY(0px) rotate(-5deg); }
+        50% { transform: translateY(-10px) rotate(-2deg); }
+      }
+      .float-note { animation: floatNote 4.8s ease-in-out infinite; transform-origin: 725px 128px; }
+      @keyframes floatNote {
+        0%, 100% { transform: translateY(0px) rotate(1.5deg); }
+        50% { transform: translateY(-15px) rotate(-1.5deg); }
+      }
+      .tw1 { animation: tw 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .tw2 { animation: tw 3.4s ease-in-out infinite 0.9s; transform-box: fill-box; transform-origin: center; }
+      .tw3 { animation: tw 4.1s ease-in-out infinite 1.7s; transform-box: fill-box; transform-origin: center; }
+      @keyframes tw {
+        0%, 100% { opacity: 0.28; transform: scale(0.72); }
+        50% { opacity: 1; transform: scale(1.22); }
+      }
+      .drift-petal { animation: driftPetal 6.5s ease-in-out infinite; }
+      .drift-petal2 { animation: driftPetal 7.8s ease-in-out infinite 2s; }
+      @keyframes driftPetal {
+        0%, 100% { transform: translate(0px, 0px) rotate(0deg); opacity: 0.7; }
+        50% { transform: translate(12px, -14px) rotate(24deg); opacity: 1; }
+      }
+      .tiny-plane { animation: glide 7s ease-in-out infinite; }
+      @keyframes glide {
+        0% { transform: translate(0px, 0px) rotate(-6deg); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translate(145px, -44px) rotate(4deg); opacity: 0; }
+      }
+      .ring-spin { animation: spin 28s linear infinite; transform-origin: 0px 0px; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    </style>
+    <path id="pmArc" d="M -22 0 A 22 22 0 1 1 22 0 A 22 22 0 1 1 -22 0" fill="none"/>
+  </defs>
+
+  <!-- Outer postcard base -->
+  <rect width="980" height="320" rx="28" fill="url(#bg)"/>
+  <rect width="980" height="320" rx="28" fill="url(#moonGlow)"/>
+  <rect width="980" height="320" rx="28" fill="url(#leftGlow)"/>
+
+  <!-- Subtle airmail ribbon strip top & bottom -->
+  <rect x="28" y="0" width="924" height="8" rx="4" fill="url(#airmail)"/>
+  <rect x="28" y="312" width="924" height="8" rx="4" fill="url(#airmail)"/>
+
+  <!-- Inner gold hairline frame -->
+  <rect x="18" y="18" width="944" height="284" rx="20" fill="none" stroke="#ffe19e" stroke-opacity="0.32" stroke-width="1.5"/>
+  <rect x="24" y="24" width="932" height="272" rx="16" fill="none" stroke="#ffe19e" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="6 8"/>
+
+  <!-- Twinkling sky stars & sparkles -->
+  <g fill="#fff5d8">
+    <circle class="tw1" cx="76" cy="56" r="2"/>
+    <circle class="tw2" cx="195" cy="48" r="1.5"/>
+    <circle class="tw3" cx="352" cy="64" r="2.2"/>
+    <circle class="tw1" cx="554" cy="48" r="1.8"/>
+    <circle class="tw2" cx="634" cy="260" r="2"/>
+    <circle class="tw3" cx="904" cy="66" r="2.4"/>
+    <circle class="tw1" cx="892" cy="252" r="1.9"/>
+    <circle class="tw2" cx="122" cy="270" r="1.7"/>
+    <circle class="tw3" cx="448" cy="268" r="2"/>
+  </g>
+  <g filter="url(#glow)">
+    <path class="tw2" d="M582 88 L586 100 L598 104 L586 108 L582 120 L578 108 L566 104 L578 100 Z" fill="#ffe18f"/>
+    <path class="tw1" d="M874 134 L877 143 L886 146 L877 149 L874 158 L871 149 L862 146 L871 143 Z" fill="#ff9bd0"/>
+    <path class="tw3" d="M852 240 L854.5 247 L861.5 249.5 L854.5 252 L852 259 L849.5 252 L842.5 249.5 L849.5 247 Z" fill="#9de7ff"/>
+  </g>
+
+  <!-- Soft drifting rose petals -->
+  <ellipse class="drift-petal" cx="545" cy="224" rx="9" ry="5" fill="#ffa1c4" opacity="0.72" transform="rotate(-28 545 224)"/>
+  <ellipse class="drift-petal2" cx="610" cy="64" rx="7" ry="4" fill="#ffc4d9" opacity="0.65" transform="rotate(20 610 64)"/>
+  <ellipse class="drift-petal" cx="908" cy="196" rx="8" ry="4.5" fill="#ffd9a0" opacity="0.6" transform="rotate(-40 908 196)"/>
+
+  <!-- Curved dashed flight trail leading from text to envelope -->
+  <path d="M402 184 Q510 132 582 162" fill="none" stroke="#ffe19e" stroke-opacity="0.34" stroke-width="2" stroke-dasharray="5 8"/>
+  <g class="tiny-plane">
+    <path d="M412 180 L432 174 L418 189 L420 182 Z" fill="#fff5e0"/>
+  </g>
+
+  <!-- Circular vintage postmark stamp -->
+  <g transform="translate(486, 96)" opacity="0.46">
+    <circle r="38" fill="none" stroke="#ffd89c" stroke-width="1.6"/>
+    <circle r="31" fill="none" stroke="#ffd89c" stroke-width="1" stroke-dasharray="3 3"/>
+    <g class="ring-spin">
+      <text font-family="'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#ffe6b8" letter-spacing="1.8" text-anchor="middle">
+        <textPath href="#pmArc" startOffset="50%">• SPECIAL • DELIVERY • EVERAFTER</textPath>
+      </text>
+    </g>
+    <path d="M -11 0 L 11 0" stroke="#ffd89c" stroke-width="1.2"/>
+    <text y="-4" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="7.5" fill="#ffe6b8" font-weight="700">AIR MAIL</text>
+    <text y="10" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="7" fill="#ffe6b8">EST. 2026</text>
+  </g>
+
+  <!-- Left editorial headline block -->
+  <g transform="translate(68, 92)">
+    <!-- Special Delivery stamp pill -->
+    <g>
+      <rect width="196" height="26" rx="13" fill="#ff7aa8" fill-opacity="0.18" stroke="#ff9bc0" stroke-opacity="0.65" stroke-width="1.2"/>
+      <text x="98" y="17" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#ffd2e4" letter-spacing="2">✉ SPECIAL DELIVERY</text>
+    </g>
+
+    <!-- Main brand title -->
+    <text y="92" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700" font-style="italic" fill="url(#goldText)" letter-spacing="0.5">Everafter</text>
+
+    <!-- Tagline -->
+    <text y="128" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic" fill="#fff2de" opacity="0.9">a little something for you — tucked inside a world.</text>
+
+    <!-- Minimal metadata line -->
+    <text y="164" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#d9c6f2" letter-spacing="2" opacity="0.82">27 WORLDS  ·  15 PAPERS  ·  7 ENVELOPES  ·  WAX SEALED</text>
+  </g>
+
+  <!-- Right hero: floating envelope with peeking handwritten letter -->
+  <g class="float-env" filter="url(#drop)">
+    <!-- Open top flap behind the peeking note -->
+    <path d="M620 122 L727 62 L834 122 Z" fill="url(#envFlap)" stroke="#dfb579" stroke-width="1.5"/>
+
+    <!-- Back interior rectangle -->
+    <rect x="618" y="114" width="218" height="142" rx="15" fill="url(#envBack)" stroke="#d9b078" stroke-width="2"/>
+
+    <!-- Peeking letter sheet -->
+    <g class="float-note">
+      <rect x="640" y="68" width="174" height="122" rx="10" fill="url(#creamCard)" stroke="#ebd1a4" stroke-width="1.5"/>
+      <text x="727" y="102" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#b82c56" font-weight="700">Hello, you.</text>
+      <path d="M664 118 H790 M664 132 H768 M664 146 H736" stroke="#d5bda0" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Tiny heart doodle -->
+      <path d="M778 148 C778 148 772 143.5 772 140 C772 137.8 774 136.5 775.5 136.5 C776.8 136.5 778 137.8 778 137.8 C778 137.8 779.2 136.5 780.5 136.5 C782 136.5 784 137.8 784 140 C784 143.5 778 148 778 148 Z" fill="#f06595"/>
+    </g>
+
+    <!-- Front pocket -->
+    <path d="M618 124 L727 196 L836 124 L836 241 Q836 256 821 256 L633 256 Q618 256 618 241 Z" fill="url(#creamCard)" stroke="#e4c287" stroke-width="2"/>
+    <path d="M622 252 L727 180 L832 252" fill="none" stroke="#e4caa0" stroke-width="1.6"/>
+
+    <!-- Soft satin ribbon band -->
+    <rect x="618" y="218" width="218" height="12" fill="#f27ba3" opacity="0.28"/>
+
+    <!-- Vintage postage stamp on envelope -->
+    <g transform="translate(788, 200) rotate(7)">
+      <rect width="34" height="40" rx="3" fill="#fffdf8" stroke="#fffdf8" stroke-width="2" stroke-dasharray="3 2.5"/>
+      <rect x="3" y="3" width="28" height="34" rx="2" fill="#7c4bc9"/>
+      <path d="M17 11 L19.2 17 L25.5 17 L20.4 20.6 L22.2 26.5 L17 22.8 L11.8 26.5 L13.6 20.6 L8.5 17 L14.8 17 Z" fill="#ffe188"/>
+      <text x="17" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="5" fill="#fff6e3">Everafter</text>
+    </g>
+
+    <!-- Glossy crimson wax seal -->
+    <circle cx="727" cy="196" r="24" fill="url(#sealGrad)" stroke="#7a1129" stroke-width="2"/>
+    <circle cx="727" cy="196" r="18" fill="none" stroke="#ffaac0" stroke-opacity="0.48" stroke-width="1.4"/>
+    <path d="M727 205 C727 205 716.5 197.5 716.5 191.5 C716.5 188 719.5 185.5 722.5 185.5 C724.5 185.5 727 187.8 727 187.8 C727 187.8 729.5 185.5 731.5 185.5 C734.5 185.5 737.5 188 737.5 191.5 C737.5 197.5 727 205 727 205 Z" fill="#fff3de"/>
+  </g>
+</svg>
