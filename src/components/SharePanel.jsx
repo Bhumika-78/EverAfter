@@ -4,7 +4,7 @@ import { Copy, Trash2, Pencil, Eye } from 'lucide-react';
 
 export default function SharePanel({ id, onEdit, onDelete }) {
   const productionOrigin = 'https://everafter-worlds.vercel.app';
-  const url = `${location.Origin}/l/${id}`;
+  const url = `${productionOrigin}/l/${id}`;
   const [note, setNote] = useState('');
   const copy = async () => {
     try {
