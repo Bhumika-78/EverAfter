@@ -17,7 +17,7 @@ export default defineConfig(() => {
           const siteOrigin = (vercelHost ? `https://${vercelHost.replace(/^https?:\/\//i, '').replace(/\/$/, '')}` : '') || appUrl;
           if (!siteOrigin) return html;
           return html
-            .replaceAll('content="/og-preview.png"', `content="${siteOrigin}/og-preview.png"`)
+            .replaceAll('content="/og-preview.jpg"', `content="${siteOrigin}/og-preview.jpg"`)
             .replace('</head>', `    <meta property="og:url" content="${siteOrigin}/" />\n  </head>`);
         },
       },
