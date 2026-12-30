@@ -1,0 +1,94 @@
+<svg viewBox="0 0 960 280" width="960" height="280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Everafter — text messages are boring">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0824"/>
+      <stop offset="52%" stop-color="#28185c"/>
+      <stop offset="100%" stop-color="#5c286f"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="76%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#ffd97d" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#ff8ec6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ff8ec6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="100%" stop-color="#f2e1c4"/>
+    </linearGradient>
+    <linearGradient id="flap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe7b5"/>
+      <stop offset="100%" stop-color="#e3c58f"/>
+    </linearGradient>
+    <radialGradient id="wax" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#f25776"/>
+      <stop offset="65%" stop-color="#b81f42"/>
+      <stop offset="100%" stop-color="#7c122a"/>
+    </radialGradient>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#08041c" flood-opacity="0.55"/>
+    </filter>
+    <style>
+      .bob { animation: bob 4.2s ease-in-out infinite; transform-origin: 730px 145px; }
+      @keyframes bob { 0%, 100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-10px) rotate(-1deg); } }
+      .tw { animation: tw 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .tw2 { animation: tw 3.6s ease-in-out infinite 1s; transform-box: fill-box; transform-origin: center; }
+      @keyframes tw { 0%, 100% { opacity: 0.25; transform: scale(0.75); } 50% { opacity: 1; transform: scale(1.2); } }
+    </style>
+  </defs>
+
+  <!-- Rounded twilight card -->
+  <rect width="960" height="280" rx="26" fill="url(#sky)"/>
+  <rect width="960" height="280" rx="26" fill="url(#halo)"/>
+  <rect x="1.5" y="1.5" width="957" height="277" rx="24.5" fill="none" stroke="#ffd88d" stroke-opacity="0.28" stroke-width="2"/>
+
+  <!-- Subtle stars -->
+  <g fill="#fff5d6">
+    <circle class="tw" cx="92" cy="54" r="2.2"/>
+    <circle class="tw2" cx="240" cy="40" r="1.6"/>
+    <circle class="tw" cx="420" cy="68" r="2.4"/>
+    <circle class="tw2" cx="510" cy="36" r="1.8"/>
+    <circle class="tw" cx="615" cy="222" r="2.1"/>
+    <circle class="tw2" cx="878" cy="62" r="2.6"/>
+    <circle class="tw" cx="892" cy="212" r="1.8"/>
+    <circle class="tw2" cx="148" cy="236" r="1.9"/>
+    <circle class="tw" cx="490" cy="230" r="1.7"/>
+  </g>
+  <!-- 4-point sparkles -->
+  <path class="tw2" d="M560 72 L564 84 L576 88 L564 92 L560 104 L556 92 L544 88 L556 84 Z" fill="#ffe18c"/>
+  <path class="tw" d="M846 196 L849 204 L857 207 L849 210 L846 218 L843 210 L835 207 L843 204 Z" fill="#ff9fd0"/>
+  <path class="tw" d="M624 108 L626.5 115 L633.5 117.5 L626.5 120 L624 127 L621.5 120 L614.5 117.5 L621.5 115 Z" fill="#b8eaff"/>
+
+  <!-- Left typography -->
+  <g transform="translate(64, 96)">
+    <text font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" font-style="italic" fill="#fff6e3" letter-spacing="1">Everafter</text>
+    <text y="42" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="500" fill="#ffd995" opacity="0.95">because plain texts don’t have wax seals.</text>
+    <!-- Mini status stamps -->
+    <g transform="translate(0, 72)" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">
+      <rect width="108" height="28" rx="14" fill="#ffffff" fill-opacity="0.12" stroke="#ffd88d" stroke-opacity="0.4"/>
+      <text x="54" y="18" text-anchor="middle" fill="#fff6e3">27 WORLDS</text>
+      <rect x="120" width="108" height="28" rx="14" fill="#ffffff" fill-opacity="0.12" stroke="#ff9fd0" stroke-opacity="0.45"/>
+      <text x="174" y="18" text-anchor="middle" fill="#fff6e3">15 PAPERS</text>
+      <rect x="240" width="118" height="28" rx="14" fill="#ffffff" fill-opacity="0.12" stroke="#9be7ff" stroke-opacity="0.45"/>
+      <text x="299" y="18" text-anchor="middle" fill="#fff6e3">5-CHAR LINKS</text>
+    </g>
+  </g>
+
+  <!-- Floating sealed envelope -->
+  <g class="bob" filter="url(#soft)">
+    <!-- Back -->
+    <rect x="630" y="76" width="210" height="136" rx="14" fill="url(#paper)" stroke="#e2be7a" stroke-width="2.5"/>
+    <!-- Pocket fold lines -->
+    <path d="M634 208 L735 138 L836 208" fill="none" stroke="#dcc092" stroke-width="2"/>
+    <!-- Flap -->
+    <path d="M631 86 Q631 76 641 76 L829 76 Q839 76 839 86 L735 154 Z" fill="url(#flap)" stroke="#d9ae67" stroke-width="1.5"/>
+    <!-- Stamp corner -->
+    <g transform="translate(796, 160) rotate(6)">
+      <rect width="30" height="36" rx="3" fill="#fff" stroke="#fff" stroke-width="2" stroke-dasharray="3 2"/>
+      <rect x="3" y="3" width="24" height="30" rx="2" fill="#e6537b"/>
+      <path d="M15 23 C15 23 8 18 8 13.5 C8 11 10 9.5 12 9.5 C13.5 9.5 15 11 15 11 C15 11 16.5 9.5 18 9.5 C20 9.5 22 11 22 13.5 C22 18 15 23 15 23 Z" fill="#fff"/>
+    </g>
+    <!-- Crimson wax seal -->
+    <circle cx="735" cy="148" r="24" fill="url(#wax)" stroke="#7c122a" stroke-width="2"/>
+    <circle cx="735" cy="148" r="18" fill="none" stroke="#ff9db2" stroke-opacity="0.45" stroke-width="1.5"/>
+    <path d="M735 157 C735 157 725 150 725 144 C725 140.5 728 138 731 138 C733 138 735 140 735 140 C735 140 737 138 739 138 C742 138 745 140.5 745 144 C745 150 735 157 735 157 Z" fill="#fff4e0"/>
+  </g>
+</svg>
